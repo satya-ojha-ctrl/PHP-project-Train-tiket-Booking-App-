@@ -1,0 +1,68 @@
+.custom-modal {
+    background: rgba(0, 0, 0, 0.7);
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40%;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    color: white;
+}
+
+.modal-content {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+.modal-content h4 {
+    text-align: center;
+    color: #ffcc00;
+}
+
+.modal-content .form-control {
+    background: #2c2c2c;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.modal-content .form-control::placeholder {
+    color: #aaa;
+}
+
+.modal-content label {
+    font-weight: bold;
+    color: #ddd;
+}
+
+.modal-content .btn-success {
+    background: #ffcc00;
+    border: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.modal-content .btn-success:hover {
+    background: #e6b800;
+}
+
+.close-btn {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 50%;
+}

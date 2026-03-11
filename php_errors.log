@@ -1,0 +1,76 @@
+[21-Mar-2025 09:03:33 UTC] PHP Warning:  include(dbprocess.php): Failed to open stream: No such file or directory in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:03:33 UTC] PHP Warning:  include(): Failed opening 'dbprocess.php' for inclusion (include_path='.;C:\php\pear') in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:03:33 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:03:33 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:03:33 UTC] sendMessage.php: Sending message - hyy
+[21-Mar-2025 09:03:33 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\Apache24\htdocs\newphp\sendmessage.php:39
+Stack trace:
+#0 {main}
+  thrown in C:\Apache24\htdocs\newphp\sendmessage.php on line 39
+[21-Mar-2025 09:03:35 UTC] PHP Warning:  include(dbprocess.php): Failed to open stream: No such file or directory in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:03:35 UTC] PHP Warning:  include(): Failed opening 'dbprocess.php' for inclusion (include_path='.;C:\php\pear') in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:03:35 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:03:35 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:03:35 UTC] sendMessage.php: Sending message - hyy
+[21-Mar-2025 09:03:35 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\Apache24\htdocs\newphp\sendmessage.php:39
+Stack trace:
+#0 {main}
+  thrown in C:\Apache24\htdocs\newphp\sendmessage.php on line 39
+[21-Mar-2025 09:06:29 UTC] PHP Warning:  include(dbprocess.php): Failed to open stream: No such file or directory in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:29 UTC] PHP Warning:  include(): Failed opening 'dbprocess.php' for inclusion (include_path='.;C:\php\pear') in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:29 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:06:29 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:06:29 UTC] sendMessage.php: Sending message - hyy
+[21-Mar-2025 09:06:29 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\Apache24\htdocs\newphp\sendmessage.php:39
+Stack trace:
+#0 {main}
+  thrown in C:\Apache24\htdocs\newphp\sendmessage.php on line 39
+[21-Mar-2025 09:06:31 UTC] PHP Warning:  include(dbprocess.php): Failed to open stream: No such file or directory in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:31 UTC] PHP Warning:  include(): Failed opening 'dbprocess.php' for inclusion (include_path='.;C:\php\pear') in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:31 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:06:31 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:06:31 UTC] sendMessage.php: Sending message - hyy
+[21-Mar-2025 09:06:31 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\Apache24\htdocs\newphp\sendmessage.php:39
+Stack trace:
+#0 {main}
+  thrown in C:\Apache24\htdocs\newphp\sendmessage.php on line 39
+[21-Mar-2025 09:06:32 UTC] PHP Warning:  include(dbprocess.php): Failed to open stream: No such file or directory in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:32 UTC] PHP Warning:  include(): Failed opening 'dbprocess.php' for inclusion (include_path='.;C:\php\pear') in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:32 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:06:32 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:06:32 UTC] sendMessage.php: Sending message - hyy
+[21-Mar-2025 09:06:32 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\Apache24\htdocs\newphp\sendmessage.php:39
+Stack trace:
+#0 {main}
+  thrown in C:\Apache24\htdocs\newphp\sendmessage.php on line 39
+[21-Mar-2025 09:06:43 UTC] PHP Warning:  include(dbprocess.php): Failed to open stream: No such file or directory in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:43 UTC] PHP Warning:  include(): Failed opening 'dbprocess.php' for inclusion (include_path='.;C:\php\pear') in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:43 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:06:43 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:06:43 UTC] sendMessage.php: Sending message - httt
+[21-Mar-2025 09:06:43 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\Apache24\htdocs\newphp\sendmessage.php:39
+Stack trace:
+#0 {main}
+  thrown in C:\Apache24\htdocs\newphp\sendmessage.php on line 39
+[21-Mar-2025 09:06:55 UTC] PHP Warning:  include(dbprocess.php): Failed to open stream: No such file or directory in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:55 UTC] PHP Warning:  include(): Failed opening 'dbprocess.php' for inclusion (include_path='.;C:\php\pear') in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:06:55 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:06:55 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:06:55 UTC] sendMessage.php: Sending message - httt
+[21-Mar-2025 09:06:55 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\Apache24\htdocs\newphp\sendmessage.php:39
+Stack trace:
+#0 {main}
+  thrown in C:\Apache24\htdocs\newphp\sendmessage.php on line 39
+[21-Mar-2025 09:11:28 UTC] PHP Warning:  include(dbprocess.php): Failed to open stream: No such file or directory in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:11:28 UTC] PHP Warning:  include(): Failed opening 'dbprocess.php' for inclusion (include_path='.;C:\php\pear') in C:\Apache24\htdocs\newphp\sendmessage.php on line 9
+[21-Mar-2025 09:11:28 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:11:28 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:11:28 UTC] sendMessage.php: Sending message - hyy
+[21-Mar-2025 09:11:28 UTC] PHP Fatal error:  Uncaught Error: Class "Database" not found in C:\Apache24\htdocs\newphp\sendmessage.php:39
+Stack trace:
+#0 {main}
+  thrown in C:\Apache24\htdocs\newphp\sendmessage.php on line 39
+[21-Mar-2025 09:12:11 UTC] sendMessage.php: Script started
+[21-Mar-2025 09:12:11 UTC] sendMessage.php: User ID - 8
+[21-Mar-2025 09:12:11 UTC] sendMessage.php: Sending message - hyy
+[21-Mar-2025 09:12:11 UTC] sendMessage.php: Database operation result - Success
